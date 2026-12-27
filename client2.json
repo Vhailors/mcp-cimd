@@ -1,0 +1,13 @@
+{
+  "client_id": "https://vhailors.github.io/mcp-cimd/client2.json",
+  "client_name": "cc-only-client",
+  "client_uri": "https://opencode.ai",
+  "redirect_uris": [
+    "http://localhost/callback"
+  ],
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": [],
+  "token_endpoint_auth_method": "none"
+}
